@@ -36,1489 +36,1495 @@
     "ENTG",
     "AMKR"
   ],
-  "updated_at": "2026-12-26T02:31:05.548023+00:00",
+  "updated_at": "2026-12-29T04:20:02.062857+00:00",
   "rows": [
     {
       "date": "2026-01-02",
-      "sox_market_cap_trn": 10.8358,
+      "sox_market_cap_trn": 10.8034,
       "us_market_cap_trn": 67.0537,
-      "share_pct": 16.1599
+      "share_pct": 16.1115
     },
     {
       "date": "2026-01-05",
-      "sox_market_cap_trn": 10.8734,
+      "sox_market_cap_trn": 10.8391,
       "us_market_cap_trn": 67.5582,
-      "share_pct": 16.0948
+      "share_pct": 16.0441
     },
     {
       "date": "2026-01-06",
-      "sox_market_cap_trn": 10.9862,
+      "sox_market_cap_trn": 10.9504,
       "us_market_cap_trn": 68.0307,
-      "share_pct": 16.1489
+      "share_pct": 16.0963
     },
     {
       "date": "2026-01-07",
-      "sox_market_cap_trn": 10.9535,
+      "sox_market_cap_trn": 10.9188,
       "us_market_cap_trn": 67.7994,
-      "share_pct": 16.1557
+      "share_pct": 16.1045
     },
     {
       "date": "2026-01-08",
-      "sox_market_cap_trn": 10.7359,
+      "sox_market_cap_trn": 10.7022,
       "us_market_cap_trn": 67.8174,
-      "share_pct": 15.8307
+      "share_pct": 15.7808
     },
     {
       "date": "2026-01-09",
-      "sox_market_cap_trn": 10.9432,
+      "sox_market_cap_trn": 10.9093,
       "us_market_cap_trn": 68.268,
-      "share_pct": 16.0298
+      "share_pct": 15.9801
     },
     {
       "date": "2026-01-12",
-      "sox_market_cap_trn": 11.0247,
+      "sox_market_cap_trn": 10.9897,
       "us_market_cap_trn": 68.3936,
-      "share_pct": 16.1196
+      "share_pct": 16.0683
     },
     {
       "date": "2026-01-13",
-      "sox_market_cap_trn": 11.0737,
+      "sox_market_cap_trn": 11.0379,
       "us_market_cap_trn": 68.256,
-      "share_pct": 16.2238
+      "share_pct": 16.1713
     },
     {
       "date": "2026-01-14",
-      "sox_market_cap_trn": 10.9105,
+      "sox_market_cap_trn": 10.8745,
       "us_market_cap_trn": 67.9888,
-      "share_pct": 16.0475
+      "share_pct": 15.9946
     },
     {
       "date": "2026-01-15",
-      "sox_market_cap_trn": 11.1638,
+      "sox_market_cap_trn": 11.1283,
       "us_market_cap_trn": 68.1982,
-      "share_pct": 16.3697
+      "share_pct": 16.3176
     },
     {
       "date": "2026-01-16",
-      "sox_market_cap_trn": 11.246,
+      "sox_market_cap_trn": 11.2104,
       "us_market_cap_trn": 68.1583,
-      "share_pct": 16.4999
+      "share_pct": 16.4476
     },
     {
       "date": "2026-01-20",
-      "sox_market_cap_trn": 10.8533,
+      "sox_market_cap_trn": 10.8183,
       "us_market_cap_trn": 66.8145,
-      "share_pct": 16.2439
+      "share_pct": 16.1916
     },
     {
       "date": "2026-01-21",
-      "sox_market_cap_trn": 11.1019,
+      "sox_market_cap_trn": 11.0657,
       "us_market_cap_trn": 67.606,
-      "share_pct": 16.4215
+      "share_pct": 16.3679
     },
     {
       "date": "2026-01-22",
-      "sox_market_cap_trn": 11.1502,
+      "sox_market_cap_trn": 11.1144,
       "us_market_cap_trn": 67.9629,
-      "share_pct": 16.4063
+      "share_pct": 16.3536
     },
     {
       "date": "2026-01-23",
-      "sox_market_cap_trn": 11.173,
+      "sox_market_cap_trn": 11.1372,
       "us_market_cap_trn": 67.9011,
-      "share_pct": 16.4549
+      "share_pct": 16.4021
     },
     {
       "date": "2026-01-26",
-      "sox_market_cap_trn": 11.1336,
+      "sox_market_cap_trn": 11.0973,
       "us_market_cap_trn": 68.1942,
-      "share_pct": 16.3262
+      "share_pct": 16.2732
     },
     {
       "date": "2026-01-27",
-      "sox_market_cap_trn": 11.3471,
+      "sox_market_cap_trn": 11.3098,
       "us_market_cap_trn": 68.4414,
-      "share_pct": 16.5793
+      "share_pct": 16.5247
     },
     {
       "date": "2026-01-28",
-      "sox_market_cap_trn": 11.5202,
-      "us_market_cap_trn": 68.4036,
-      "share_pct": 16.8415
+      "sox_market_cap_trn": 11.481,
+      "us_market_cap_trn": 68.4035,
+      "share_pct": 16.7843
     },
     {
       "date": "2026-01-29",
-      "sox_market_cap_trn": 11.5448,
+      "sox_market_cap_trn": 11.5055,
       "us_market_cap_trn": 68.246,
-      "share_pct": 16.9164
+      "share_pct": 16.8588
     },
     {
       "date": "2026-01-30",
-      "sox_market_cap_trn": 11.3014,
+      "sox_market_cap_trn": 11.2637,
       "us_market_cap_trn": 67.9031,
-      "share_pct": 16.6433
+      "share_pct": 16.5879
     },
     {
       "date": "2026-02-02",
-      "sox_market_cap_trn": 11.316,
+      "sox_market_cap_trn": 11.277,
       "us_market_cap_trn": 68.2839,
-      "share_pct": 16.572
+      "share_pct": 16.5149
     },
     {
       "date": "2026-02-03",
-      "sox_market_cap_trn": 11.0285,
-      "us_market_cap_trn": 67.7595,
-      "share_pct": 16.276
+      "sox_market_cap_trn": 10.9843,
+      "us_market_cap_trn": 67.7596,
+      "share_pct": 16.2107
     },
     {
       "date": "2026-02-04",
-      "sox_market_cap_trn": 10.5773,
+      "sox_market_cap_trn": 10.5353,
       "us_market_cap_trn": 67.4405,
-      "share_pct": 15.6839
+      "share_pct": 15.6216
     },
     {
       "date": "2026-02-05",
-      "sox_market_cap_trn": 10.5617,
+      "sox_market_cap_trn": 10.5194,
       "us_market_cap_trn": 66.5732,
-      "share_pct": 15.8648
+      "share_pct": 15.8012
     },
     {
       "date": "2026-02-06",
-      "sox_market_cap_trn": 11.2541,
+      "sox_market_cap_trn": 11.2072,
       "us_market_cap_trn": 67.9809,
-      "share_pct": 16.5548
+      "share_pct": 16.4858
     },
     {
       "date": "2026-02-09",
-      "sox_market_cap_trn": 11.4722,
+      "sox_market_cap_trn": 11.4238,
       "us_market_cap_trn": 68.3158,
-      "share_pct": 16.793
+      "share_pct": 16.7221
     },
     {
       "date": "2026-02-10",
-      "sox_market_cap_trn": 11.4152,
+      "sox_market_cap_trn": 11.3676,
       "us_market_cap_trn": 68.1483,
-      "share_pct": 16.7506
+      "share_pct": 16.6807
     },
     {
       "date": "2026-02-11",
-      "sox_market_cap_trn": 11.6282,
+      "sox_market_cap_trn": 11.578,
       "us_market_cap_trn": 68.0826,
-      "share_pct": 17.0796
+      "share_pct": 17.0059
     },
     {
       "date": "2026-02-12",
-      "sox_market_cap_trn": 11.3908,
+      "sox_market_cap_trn": 11.3422,
       "us_market_cap_trn": 66.9939,
-      "share_pct": 17.0027
+      "share_pct": 16.9302
     },
     {
       "date": "2026-02-13",
-      "sox_market_cap_trn": 11.2978,
+      "sox_market_cap_trn": 11.2486,
       "us_market_cap_trn": 67.1215,
-      "share_pct": 16.8318
+      "share_pct": 16.7586
     },
     {
       "date": "2026-02-17",
-      "sox_market_cap_trn": 11.3613,
+      "sox_market_cap_trn": 11.3136,
       "us_market_cap_trn": 67.2053,
-      "share_pct": 16.9054
+      "share_pct": 16.8344
     },
     {
       "date": "2026-02-18",
-      "sox_market_cap_trn": 11.4816,
+      "sox_market_cap_trn": 11.4324,
       "us_market_cap_trn": 67.5562,
-      "share_pct": 16.9956
+      "share_pct": 16.9228
     },
     {
       "date": "2026-02-19",
-      "sox_market_cap_trn": 11.4519,
+      "sox_market_cap_trn": 11.4026,
       "us_market_cap_trn": 67.4286,
-      "share_pct": 16.9838
+      "share_pct": 16.9106
     },
     {
       "date": "2026-02-20",
-      "sox_market_cap_trn": 11.5813,
+      "sox_market_cap_trn": 11.5306,
       "us_market_cap_trn": 67.8433,
-      "share_pct": 17.0707
+      "share_pct": 16.9959
     },
     {
       "date": "2026-02-23",
-      "sox_market_cap_trn": 11.585,
+      "sox_market_cap_trn": 11.5353,
       "us_market_cap_trn": 67.0837,
-      "share_pct": 17.2695
+      "share_pct": 17.1954
     },
     {
       "date": "2026-02-24",
-      "sox_market_cap_trn": 11.7351,
+      "sox_market_cap_trn": 11.6837,
       "us_market_cap_trn": 67.6319,
-      "share_pct": 17.3515
+      "share_pct": 17.2755
     },
     {
       "date": "2026-02-25",
-      "sox_market_cap_trn": 11.908,
+      "sox_market_cap_trn": 11.8544,
       "us_market_cap_trn": 68.1543,
-      "share_pct": 17.4721
+      "share_pct": 17.3935
     },
     {
       "date": "2026-02-26",
-      "sox_market_cap_trn": 11.4333,
-      "us_market_cap_trn": 67.8871,
-      "share_pct": 16.8417
+      "sox_market_cap_trn": 11.3814,
+      "us_market_cap_trn": 67.8872,
+      "share_pct": 16.7651
     },
     {
       "date": "2026-02-27",
-      "sox_market_cap_trn": 11.1964,
+      "sox_market_cap_trn": 11.1464,
       "us_market_cap_trn": 67.5442,
-      "share_pct": 16.5764
+      "share_pct": 16.5024
     },
     {
       "date": "2026-03-02",
-      "sox_market_cap_trn": 11.2784,
+      "sox_market_cap_trn": 11.2276,
       "us_market_cap_trn": 67.614,
-      "share_pct": 16.6806
+      "share_pct": 16.6054
     },
     {
       "date": "2026-03-03",
-      "sox_market_cap_trn": 10.9346,
+      "sox_market_cap_trn": 10.8871,
       "us_market_cap_trn": 66.9381,
-      "share_pct": 16.3354
+      "share_pct": 16.2644
     },
     {
       "date": "2026-03-04",
-      "sox_market_cap_trn": 11.1393,
+      "sox_market_cap_trn": 11.0916,
       "us_market_cap_trn": 67.4286,
-      "share_pct": 16.5202
+      "share_pct": 16.4495
     },
     {
       "date": "2026-03-05",
-      "sox_market_cap_trn": 11.1334,
+      "sox_market_cap_trn": 11.0857,
       "us_market_cap_trn": 66.9919,
-      "share_pct": 16.619
+      "share_pct": 16.5478
     },
     {
       "date": "2026-03-06",
-      "sox_market_cap_trn": 10.7518,
+      "sox_market_cap_trn": 10.7091,
       "us_market_cap_trn": 66.0768,
-      "share_pct": 16.2717
+      "share_pct": 16.2071
     },
     {
       "date": "2026-03-09",
-      "sox_market_cap_trn": 11.1305,
+      "sox_market_cap_trn": 11.0842,
       "us_market_cap_trn": 66.649,
-      "share_pct": 16.7002
+      "share_pct": 16.6307
     },
     {
       "date": "2026-03-10",
-      "sox_market_cap_trn": 11.2057,
+      "sox_market_cap_trn": 11.1587,
       "us_market_cap_trn": 66.4955,
-      "share_pct": 16.8518
+      "share_pct": 16.7811
     },
     {
       "date": "2026-03-11",
-      "sox_market_cap_trn": 11.3039,
+      "sox_market_cap_trn": 11.2567,
       "us_market_cap_trn": 66.4416,
-      "share_pct": 17.0132
+      "share_pct": 16.9422
     },
     {
       "date": "2026-03-12",
-      "sox_market_cap_trn": 10.9913,
+      "sox_market_cap_trn": 10.9466,
       "us_market_cap_trn": 65.3809,
-      "share_pct": 16.8112
+      "share_pct": 16.7427
     },
     {
       "date": "2026-03-13",
-      "sox_market_cap_trn": 10.8915,
+      "sox_market_cap_trn": 10.8468,
       "us_market_cap_trn": 65.024,
-      "share_pct": 16.75
+      "share_pct": 16.6812
     },
     {
       "date": "2026-03-16",
-      "sox_market_cap_trn": 11.0595,
+      "sox_market_cap_trn": 11.0129,
       "us_market_cap_trn": 65.688,
-      "share_pct": 16.8365
+      "share_pct": 16.7655
     },
     {
       "date": "2026-03-17",
-      "sox_market_cap_trn": 11.0918,
+      "sox_market_cap_trn": 11.045,
       "us_market_cap_trn": 65.9093,
-      "share_pct": 16.8288
+      "share_pct": 16.7578
     },
     {
       "date": "2026-03-18",
-      "sox_market_cap_trn": 10.9823,
+      "sox_market_cap_trn": 10.9354,
       "us_market_cap_trn": 65.0021,
-      "share_pct": 16.8953
+      "share_pct": 16.8232
     },
     {
       "date": "2026-03-19",
-      "sox_market_cap_trn": 10.9834,
+      "sox_market_cap_trn": 10.9362,
       "us_market_cap_trn": 64.8865,
-      "share_pct": 16.9271
+      "share_pct": 16.8543
     },
     {
       "date": "2026-03-20",
-      "sox_market_cap_trn": 10.6653,
+      "sox_market_cap_trn": 10.6198,
       "us_market_cap_trn": 63.8696,
-      "share_pct": 16.6985
+      "share_pct": 16.6274
     },
     {
       "date": "2026-03-23",
-      "sox_market_cap_trn": 10.8724,
-      "us_market_cap_trn": 64.6372,
-      "share_pct": 16.8207
+      "sox_market_cap_trn": 10.825,
+      "us_market_cap_trn": 64.6373,
+      "share_pct": 16.7473
     },
     {
       "date": "2026-03-24",
-      "sox_market_cap_trn": 10.9197,
+      "sox_market_cap_trn": 10.8697,
       "us_market_cap_trn": 64.4359,
-      "share_pct": 16.9466
+      "share_pct": 16.869
     },
     {
       "date": "2026-03-25",
-      "sox_market_cap_trn": 11.0761,
+      "sox_market_cap_trn": 11.0256,
       "us_market_cap_trn": 64.8287,
-      "share_pct": 17.0851
+      "share_pct": 17.0072
     },
     {
       "date": "2026-03-26",
-      "sox_market_cap_trn": 10.548,
+      "sox_market_cap_trn": 10.5016,
       "us_market_cap_trn": 63.7121,
-      "share_pct": 16.5557
+      "share_pct": 16.4828
     },
     {
       "date": "2026-03-27",
-      "sox_market_cap_trn": 10.3713,
+      "sox_market_cap_trn": 10.3252,
       "us_market_cap_trn": 62.6197,
-      "share_pct": 16.5624
+      "share_pct": 16.4887
     },
     {
       "date": "2026-03-30",
-      "sox_market_cap_trn": 10.0749,
+      "sox_market_cap_trn": 10.0318,
       "us_market_cap_trn": 62.3377,
-      "share_pct": 16.1619
+      "share_pct": 16.0926
     },
     {
       "date": "2026-03-31",
-      "sox_market_cap_trn": 10.6665,
+      "sox_market_cap_trn": 10.6202,
       "us_market_cap_trn": 64.1637,
-      "share_pct": 16.6239
+      "share_pct": 16.5517
     },
     {
       "date": "2026-04-01",
-      "sox_market_cap_trn": 10.8621,
+      "sox_market_cap_trn": 10.8134,
       "us_market_cap_trn": 64.6497,
-      "share_pct": 16.8015
+      "share_pct": 16.7261
     },
     {
       "date": "2026-04-02",
-      "sox_market_cap_trn": 10.8872,
-      "us_market_cap_trn": 64.7537,
-      "share_pct": 16.8132
+      "sox_market_cap_trn": 10.8388,
+      "us_market_cap_trn": 64.7538,
+      "share_pct": 16.7385
     },
     {
       "date": "2026-04-06",
-      "sox_market_cap_trn": 10.9444,
+      "sox_market_cap_trn": 10.8952,
       "us_market_cap_trn": 65.0438,
-      "share_pct": 16.8263
+      "share_pct": 16.7505
     },
     {
       "date": "2026-04-07",
-      "sox_market_cap_trn": 11.0846,
+      "sox_market_cap_trn": 11.0345,
       "us_market_cap_trn": 65.0878,
-      "share_pct": 17.0302
+      "share_pct": 16.9533
     },
     {
       "date": "2026-04-08",
-      "sox_market_cap_trn": 11.6221,
+      "sox_market_cap_trn": 11.5661,
       "us_market_cap_trn": 66.7418,
-      "share_pct": 17.4135
+      "share_pct": 17.3297
     },
     {
       "date": "2026-04-09",
-      "sox_market_cap_trn": 11.785,
+      "sox_market_cap_trn": 11.7282,
       "us_market_cap_trn": 67.0918,
-      "share_pct": 17.5655
+      "share_pct": 17.4808
     },
     {
       "date": "2026-04-10",
-      "sox_market_cap_trn": 12.0598,
+      "sox_market_cap_trn": 12.0023,
       "us_market_cap_trn": 67.0118,
-      "share_pct": 17.9965
+      "share_pct": 17.9108
     },
     {
       "date": "2026-04-13",
-      "sox_market_cap_trn": 12.1772,
+      "sox_market_cap_trn": 12.1194,
       "us_market_cap_trn": 67.7358,
-      "share_pct": 17.9775
+      "share_pct": 17.8922
     },
     {
       "date": "2026-04-14",
-      "sox_market_cap_trn": 12.4909,
+      "sox_market_cap_trn": 12.4338,
       "us_market_cap_trn": 68.5319,
-      "share_pct": 18.2264
+      "share_pct": 18.1431
     },
     {
       "date": "2026-04-15",
-      "sox_market_cap_trn": 12.5643,
+      "sox_market_cap_trn": 12.5073,
       "us_market_cap_trn": 69.0499,
-      "share_pct": 18.1959
+      "share_pct": 18.1134
     },
     {
       "date": "2026-04-16",
-      "sox_market_cap_trn": 12.5402,
+      "sox_market_cap_trn": 12.4831,
       "us_market_cap_trn": 69.2079,
-      "share_pct": 18.1197
+      "share_pct": 18.0371
     },
     {
       "date": "2026-04-17",
-      "sox_market_cap_trn": 12.779,
+      "sox_market_cap_trn": 12.7196,
       "us_market_cap_trn": 70.1079,
-      "share_pct": 18.2276
+      "share_pct": 18.1428
     },
     {
       "date": "2026-04-20",
-      "sox_market_cap_trn": 12.7402,
+      "sox_market_cap_trn": 12.6816,
       "us_market_cap_trn": 70.0439,
-      "share_pct": 18.1888
+      "share_pct": 18.1052
     },
     {
       "date": "2026-04-21",
-      "sox_market_cap_trn": 12.7228,
+      "sox_market_cap_trn": 12.6634,
       "us_market_cap_trn": 69.5699,
-      "share_pct": 18.2878
+      "share_pct": 18.2025
     },
     {
       "date": "2026-04-22",
-      "sox_market_cap_trn": 13.1058,
+      "sox_market_cap_trn": 13.0457,
       "us_market_cap_trn": 70.2459,
-      "share_pct": 18.6571
+      "share_pct": 18.5714
     },
     {
       "date": "2026-04-23",
-      "sox_market_cap_trn": 13.0693,
+      "sox_market_cap_trn": 13.0067,
       "us_market_cap_trn": 69.9619,
-      "share_pct": 18.6806
+      "share_pct": 18.5911
     },
     {
       "date": "2026-04-24",
-      "sox_market_cap_trn": 13.6677,
+      "sox_market_cap_trn": 13.6024,
       "us_market_cap_trn": 70.4119,
-      "share_pct": 19.4111
+      "share_pct": 19.3183
     },
     {
       "date": "2026-04-27",
-      "sox_market_cap_trn": 13.7944,
+      "sox_market_cap_trn": 13.7316,
       "us_market_cap_trn": 70.5079,
-      "share_pct": 19.5643
+      "share_pct": 19.4752
     },
     {
       "date": "2026-04-28",
-      "sox_market_cap_trn": 13.3983,
+      "sox_market_cap_trn": 13.3389,
       "us_market_cap_trn": 70.1279,
-      "share_pct": 19.1055
+      "share_pct": 19.0209
     },
     {
       "date": "2026-04-29",
-      "sox_market_cap_trn": 13.4716,
+      "sox_market_cap_trn": 13.4238,
       "us_market_cap_trn": 70.0439,
-      "share_pct": 19.2331
+      "share_pct": 19.1648
     },
     {
       "date": "2026-04-30",
-      "sox_market_cap_trn": 13.4414,
+      "sox_market_cap_trn": 13.3877,
       "us_market_cap_trn": 70.8379,
-      "share_pct": 18.9749
+      "share_pct": 18.8991
     },
     {
       "date": "2026-05-01",
-      "sox_market_cap_trn": 13.4956,
+      "sox_market_cap_trn": 13.4417,
       "us_market_cap_trn": 71.0599,
-      "share_pct": 18.9919
+      "share_pct": 18.916
     },
     {
       "date": "2026-05-04",
-      "sox_market_cap_trn": 13.4469,
+      "sox_market_cap_trn": 13.3942,
       "us_market_cap_trn": 70.7979,
-      "share_pct": 18.9934
+      "share_pct": 18.9189
     },
     {
       "date": "2026-05-05",
-      "sox_market_cap_trn": 13.6907,
+      "sox_market_cap_trn": 13.6349,
       "us_market_cap_trn": 71.3999,
-      "share_pct": 19.1747
+      "share_pct": 19.0965
     },
     {
       "date": "2026-05-06",
-      "sox_market_cap_trn": 14.4049,
-      "us_market_cap_trn": 72.3739,
-      "share_pct": 19.9035
+      "sox_market_cap_trn": 14.3451,
+      "us_market_cap_trn": 72.374,
+      "share_pct": 19.8209
     },
     {
       "date": "2026-05-07",
-      "sox_market_cap_trn": 14.238,
+      "sox_market_cap_trn": 14.1826,
       "us_market_cap_trn": 72.042,
-      "share_pct": 19.7634
+      "share_pct": 19.6866
     },
     {
       "date": "2026-05-08",
-      "sox_market_cap_trn": 14.7853,
+      "sox_market_cap_trn": 14.729,
       "us_market_cap_trn": 72.576,
-      "share_pct": 20.3722
+      "share_pct": 20.2947
     },
     {
       "date": "2026-05-11",
-      "sox_market_cap_trn": 14.9789,
+      "sox_market_cap_trn": 14.9216,
       "us_market_cap_trn": 72.728,
-      "share_pct": 20.5958
+      "share_pct": 20.517
     },
     {
       "date": "2026-05-12",
-      "sox_market_cap_trn": 14.7327,
+      "sox_market_cap_trn": 14.6766,
       "us_market_cap_trn": 72.56,
-      "share_pct": 20.3041
+      "share_pct": 20.2269
     },
     {
       "date": "2026-05-13",
-      "sox_market_cap_trn": 14.9953,
+      "sox_market_cap_trn": 14.9385,
       "us_market_cap_trn": 72.944,
-      "share_pct": 20.5573
+      "share_pct": 20.4794
     },
     {
       "date": "2026-05-14",
-      "sox_market_cap_trn": 15.3931,
+      "sox_market_cap_trn": 15.3373,
       "us_market_cap_trn": 73.482,
-      "share_pct": 20.9481
+      "share_pct": 20.8722
     },
     {
       "date": "2026-05-15",
-      "sox_market_cap_trn": 14.7488,
+      "sox_market_cap_trn": 14.696,
       "us_market_cap_trn": 72.55,
-      "share_pct": 20.3292
+      "share_pct": 20.2564
     },
     {
       "date": "2026-05-18",
-      "sox_market_cap_trn": 14.49,
+      "sox_market_cap_trn": 14.4398,
       "us_market_cap_trn": 72.474,
-      "share_pct": 19.9934
+      "share_pct": 19.9241
     },
     {
       "date": "2026-05-19",
-      "sox_market_cap_trn": 14.399,
-      "us_market_cap_trn": 72.0139,
-      "share_pct": 19.9947
+      "sox_market_cap_trn": 14.3487,
+      "us_market_cap_trn": 72.014,
+      "share_pct": 19.9249
     },
     {
       "date": "2026-05-20",
-      "sox_market_cap_trn": 14.848,
+      "sox_market_cap_trn": 14.7941,
       "us_market_cap_trn": 72.84,
-      "share_pct": 20.3844
+      "share_pct": 20.3105
     },
     {
       "date": "2026-05-21",
-      "sox_market_cap_trn": 14.8906,
+      "sox_market_cap_trn": 14.8353,
       "us_market_cap_trn": 73.02,
-      "share_pct": 20.3925
+      "share_pct": 20.3168
     },
     {
       "date": "2026-05-22",
-      "sox_market_cap_trn": 14.9074,
+      "sox_market_cap_trn": 14.8513,
       "us_market_cap_trn": 73.36,
-      "share_pct": 20.3208
+      "share_pct": 20.2444
     },
     {
       "date": "2026-05-26",
-      "sox_market_cap_trn": 15.3662,
+      "sox_market_cap_trn": 15.3053,
       "us_market_cap_trn": 73.894,
-      "share_pct": 20.7949
+      "share_pct": 20.7125
     },
     {
       "date": "2026-05-27",
-      "sox_market_cap_trn": 15.2824,
+      "sox_market_cap_trn": 15.2236,
       "us_market_cap_trn": 73.874,
-      "share_pct": 20.6871
+      "share_pct": 20.6075
     },
     {
       "date": "2026-05-28",
-      "sox_market_cap_trn": 15.4357,
+      "sox_market_cap_trn": 15.3759,
       "us_market_cap_trn": 74.334,
-      "share_pct": 20.7654
+      "share_pct": 20.6848
     },
     {
       "date": "2026-05-29",
-      "sox_market_cap_trn": 15.4464,
+      "sox_market_cap_trn": 15.3878,
       "us_market_cap_trn": 74.51,
-      "share_pct": 20.7306
+      "share_pct": 20.6519
     },
     {
       "date": "2026-06-01",
-      "sox_market_cap_trn": 15.9813,
+      "sox_market_cap_trn": 15.9235,
       "us_market_cap_trn": 74.682,
-      "share_pct": 21.3991
+      "share_pct": 21.3217
     },
     {
       "date": "2026-06-02",
-      "sox_market_cap_trn": 16.3758,
+      "sox_market_cap_trn": 16.3143,
       "us_market_cap_trn": 74.874,
-      "share_pct": 21.8711
+      "share_pct": 21.789
     },
     {
       "date": "2026-06-03",
-      "sox_market_cap_trn": 16.2788,
+      "sox_market_cap_trn": 16.2147,
       "us_market_cap_trn": 74.332,
-      "share_pct": 21.9001
+      "share_pct": 21.8139
     },
     {
       "date": "2026-06-04",
-      "sox_market_cap_trn": 15.9813,
+      "sox_market_cap_trn": 15.9176,
       "us_market_cap_trn": 74.678,
-      "share_pct": 21.4002
+      "share_pct": 21.315
     },
     {
       "date": "2026-06-05",
-      "sox_market_cap_trn": 14.6574,
+      "sox_market_cap_trn": 14.6013,
       "us_market_cap_trn": 72.678,
-      "share_pct": 20.1675
+      "share_pct": 20.0905
     },
     {
       "date": "2026-06-08",
-      "sox_market_cap_trn": 15.2345,
+      "sox_market_cap_trn": 15.1759,
       "us_market_cap_trn": 72.896,
-      "share_pct": 20.899
+      "share_pct": 20.8185
     },
     {
       "date": "2026-06-09",
-      "sox_market_cap_trn": 15.1089,
+      "sox_market_cap_trn": 15.0511,
       "us_market_cap_trn": 72.736,
-      "share_pct": 20.7722
+      "share_pct": 20.6927
     },
     {
       "date": "2026-06-10",
-      "sox_market_cap_trn": 14.5337,
+      "sox_market_cap_trn": 14.4793,
       "us_market_cap_trn": 71.6099,
-      "share_pct": 20.2957
+      "share_pct": 20.2197
     },
     {
       "date": "2026-06-11",
-      "sox_market_cap_trn": 15.3388,
+      "sox_market_cap_trn": 15.2791,
       "us_market_cap_trn": 72.862,
-      "share_pct": 21.0519
+      "share_pct": 20.9699
     },
     {
       "date": "2026-06-12",
-      "sox_market_cap_trn": 15.4938,
+      "sox_market_cap_trn": 15.4307,
       "us_market_cap_trn": 73.274,
-      "share_pct": 21.145
+      "share_pct": 21.0589
     },
     {
       "date": "2026-06-15",
-      "sox_market_cap_trn": 16.1861,
+      "sox_market_cap_trn": 16.1184,
       "us_market_cap_trn": 74.508,
-      "share_pct": 21.7239
+      "share_pct": 21.6331
     },
     {
       "date": "2026-06-16",
-      "sox_market_cap_trn": 15.501,
+      "sox_market_cap_trn": 15.4369,
       "us_market_cap_trn": 74.076,
-      "share_pct": 20.9258
+      "share_pct": 20.8393
     },
     {
       "date": "2026-06-17",
-      "sox_market_cap_trn": 15.6776,
+      "sox_market_cap_trn": 15.6136,
       "us_market_cap_trn": 73.154,
-      "share_pct": 21.4309
+      "share_pct": 21.3435
     },
     {
       "date": "2026-06-18",
-      "sox_market_cap_trn": 16.4945,
+      "sox_market_cap_trn": 16.4259,
       "us_market_cap_trn": 74.0,
-      "share_pct": 22.2898
+      "share_pct": 22.1972
     },
     {
       "date": "2026-06-22",
-      "sox_market_cap_trn": 16.5943,
+      "sox_market_cap_trn": 16.5227,
       "us_market_cap_trn": 73.764,
-      "share_pct": 22.4964
+      "share_pct": 22.3995
     },
     {
       "date": "2026-06-23",
-      "sox_market_cap_trn": 15.5166,
+      "sox_market_cap_trn": 15.4509,
       "us_market_cap_trn": 72.742,
-      "share_pct": 21.3311
+      "share_pct": 21.2407
     },
     {
       "date": "2026-06-24",
-      "sox_market_cap_trn": 15.4977,
+      "sox_market_cap_trn": 15.4308,
       "us_market_cap_trn": 72.732,
-      "share_pct": 21.3079
+      "share_pct": 21.216
     },
     {
       "date": "2026-06-25",
-      "sox_market_cap_trn": 15.7649,
+      "sox_market_cap_trn": 15.691,
       "us_market_cap_trn": 72.798,
-      "share_pct": 21.6557
+      "share_pct": 21.5542
     },
     {
       "date": "2026-06-26",
-      "sox_market_cap_trn": 15.2462,
+      "sox_market_cap_trn": 15.1778,
       "us_market_cap_trn": 72.6543,
-      "share_pct": 20.9846
+      "share_pct": 20.8905
     },
     {
       "date": "2026-06-29",
-      "sox_market_cap_trn": 15.7301,
+      "sox_market_cap_trn": 15.6576,
       "us_market_cap_trn": 73.6372,
-      "share_pct": 21.3616
+      "share_pct": 21.2632
     },
     {
       "date": "2026-06-30",
-      "sox_market_cap_trn": 16.3014,
+      "sox_market_cap_trn": 16.2257,
       "us_market_cap_trn": 74.2229,
-      "share_pct": 21.9628
+      "share_pct": 21.8607
     },
     {
       "date": "2026-07-01",
-      "sox_market_cap_trn": 15.4585,
+      "sox_market_cap_trn": 15.3916,
       "us_market_cap_trn": 74.0684,
-      "share_pct": 20.8705
+      "share_pct": 20.7803
     },
     {
       "date": "2026-07-02",
-      "sox_market_cap_trn": 14.8965,
-      "us_market_cap_trn": 73.9662,
-      "share_pct": 20.1396
+      "sox_market_cap_trn": 14.8387,
+      "us_market_cap_trn": 73.9661,
+      "share_pct": 20.0615
     },
     {
       "date": "2026-07-06",
-      "sox_market_cap_trn": 15.21,
+      "sox_market_cap_trn": 15.1506,
       "us_market_cap_trn": 74.5498,
-      "share_pct": 20.4025
+      "share_pct": 20.3228
     },
     {
       "date": "2026-07-07",
-      "sox_market_cap_trn": 14.7464,
+      "sox_market_cap_trn": 14.6927,
       "us_market_cap_trn": 74.1366,
-      "share_pct": 19.8908
+      "share_pct": 19.8184
     },
     {
       "date": "2026-07-08",
-      "sox_market_cap_trn": 15.1048,
+      "sox_market_cap_trn": 15.0498,
       "us_market_cap_trn": 73.8639,
-      "share_pct": 20.4496
+      "share_pct": 20.3751
     },
     {
       "date": "2026-07-09",
-      "sox_market_cap_trn": 15.3826,
+      "sox_market_cap_trn": 15.3258,
       "us_market_cap_trn": 74.5057,
-      "share_pct": 20.6462
+      "share_pct": 20.5699
     },
     {
       "date": "2026-07-10",
-      "sox_market_cap_trn": 15.5395,
+      "sox_market_cap_trn": 15.4832,
       "us_market_cap_trn": 74.7544,
-      "share_pct": 20.7874
+      "share_pct": 20.7121
     },
     {
       "date": "2026-07-13",
-      "sox_market_cap_trn": 14.9104,
+      "sox_market_cap_trn": 14.857,
       "us_market_cap_trn": 74.1707,
-      "share_pct": 20.1028
+      "share_pct": 20.0308
     },
     {
       "date": "2026-07-14",
-      "sox_market_cap_trn": 15.293,
+      "sox_market_cap_trn": 15.2377,
       "us_market_cap_trn": 74.4475,
-      "share_pct": 20.542
+      "share_pct": 20.4677
     },
     {
       "date": "2026-07-15",
-      "sox_market_cap_trn": 15.1277,
+      "sox_market_cap_trn": 15.0742,
       "us_market_cap_trn": 74.7003,
-      "share_pct": 20.2512
+      "share_pct": 20.1795
     },
     {
       "date": "2026-07-16",
-      "sox_market_cap_trn": 14.5886,
+      "sox_market_cap_trn": 14.5382,
       "us_market_cap_trn": 74.3312,
-      "share_pct": 19.6265
+      "share_pct": 19.5587
     },
     {
       "date": "2026-07-17",
-      "sox_market_cap_trn": 14.3153,
+      "sox_market_cap_trn": 14.2648,
       "us_market_cap_trn": 73.6151,
-      "share_pct": 19.4461
+      "share_pct": 19.3776
     },
     {
       "date": "2026-07-20",
-      "sox_market_cap_trn": 14.4138,
+      "sox_market_cap_trn": 14.3616,
       "us_market_cap_trn": 73.4627,
-      "share_pct": 19.6206
+      "share_pct": 19.5495
     },
     {
       "date": "2026-07-21",
-      "sox_market_cap_trn": 15.0611,
+      "sox_market_cap_trn": 15.0026,
       "us_market_cap_trn": 74.1046,
-      "share_pct": 20.3242
+      "share_pct": 20.2452
     },
     {
       "date": "2026-07-22",
-      "sox_market_cap_trn": 15.1835,
+      "sox_market_cap_trn": 15.1256,
       "us_market_cap_trn": 73.9882,
-      "share_pct": 20.5215
+      "share_pct": 20.4433
     },
     {
       "date": "2026-07-23",
-      "sox_market_cap_trn": 15.0474,
+      "sox_market_cap_trn": 14.9889,
       "us_market_cap_trn": 73.1498,
-      "share_pct": 20.5707
+      "share_pct": 20.4907
     },
     {
       "date": "2026-07-24",
-      "sox_market_cap_trn": 14.5862,
-      "us_market_cap_trn": 73.1718,
-      "share_pct": 19.9342
+      "sox_market_cap_trn": 14.5315,
+      "us_market_cap_trn": 73.1719,
+      "share_pct": 19.8594
     },
     {
       "date": "2026-07-27",
-      "sox_market_cap_trn": 14.1672,
+      "sox_market_cap_trn": 14.1148,
       "us_market_cap_trn": 73.2481,
-      "share_pct": 19.3414
+      "share_pct": 19.2698
     },
     {
       "date": "2026-07-28",
-      "sox_market_cap_trn": 13.7655,
+      "sox_market_cap_trn": 13.7153,
       "us_market_cap_trn": 73.4105,
-      "share_pct": 18.7514
+      "share_pct": 18.683
     },
     {
       "date": "2026-07-29",
-      "sox_market_cap_trn": 13.1307,
+      "sox_market_cap_trn": 13.0807,
       "us_market_cap_trn": 72.2933,
-      "share_pct": 18.1631
+      "share_pct": 18.0939
     },
     {
       "date": "2026-07-30",
-      "sox_market_cap_trn": 14.0233,
+      "sox_market_cap_trn": 13.9661,
       "us_market_cap_trn": 73.4667,
-      "share_pct": 19.088
+      "share_pct": 19.0101
     },
     {
       "date": "2026-07-31",
-      "sox_market_cap_trn": 14.0902,
+      "sox_market_cap_trn": 14.0327,
       "us_market_cap_trn": 73.8558,
-      "share_pct": 19.078
+      "share_pct": 19.0001
     },
     {
       "date": "2026-08-03",
-      "sox_market_cap_trn": 14.3013,
+      "sox_market_cap_trn": 14.244,
       "us_market_cap_trn": 74.9851,
-      "share_pct": 19.0721
+      "share_pct": 18.9958
     },
     {
       "date": "2026-08-04",
-      "sox_market_cap_trn": 15.0228,
+      "sox_market_cap_trn": 14.9596,
       "us_market_cap_trn": 76.3852,
-      "share_pct": 19.6671
+      "share_pct": 19.5844
     },
     {
       "date": "2026-08-05",
-      "sox_market_cap_trn": 15.0388,
+      "sox_market_cap_trn": 14.9778,
       "us_market_cap_trn": 76.1505,
-      "share_pct": 19.7487
+      "share_pct": 19.6687
     },
     {
       "date": "2026-08-06",
-      "sox_market_cap_trn": 15.0836,
+      "sox_market_cap_trn": 15.0234,
       "us_market_cap_trn": 76.0341,
-      "share_pct": 19.8379
+      "share_pct": 19.7587
     },
     {
       "date": "2026-08-07",
-      "sox_market_cap_trn": 15.3306,
+      "sox_market_cap_trn": 15.2713,
       "us_market_cap_trn": 76.5777,
-      "share_pct": 20.0197
+      "share_pct": 19.9422
     },
     {
       "date": "2026-08-10",
-      "sox_market_cap_trn": 14.9835,
+      "sox_market_cap_trn": 14.9264,
       "us_market_cap_trn": 76.5476,
-      "share_pct": 19.5741
+      "share_pct": 19.4994
     },
     {
       "date": "2026-08-11",
-      "sox_market_cap_trn": 15.046,
-      "us_market_cap_trn": 76.3511,
-      "share_pct": 19.7063
+      "sox_market_cap_trn": 14.9866,
+      "us_market_cap_trn": 76.351,
+      "share_pct": 19.6285
     },
     {
       "date": "2026-08-12",
-      "sox_market_cap_trn": 15.3927,
+      "sox_market_cap_trn": 15.3296,
       "us_market_cap_trn": 76.5877,
-      "share_pct": 20.0981
+      "share_pct": 20.0158
     },
     {
       "date": "2026-08-13",
-      "sox_market_cap_trn": 15.5191,
+      "sox_market_cap_trn": 15.4549,
       "us_market_cap_trn": 77.0832,
-      "share_pct": 20.133
+      "share_pct": 20.0497
     },
     {
       "date": "2026-08-14",
-      "sox_market_cap_trn": 15.4225,
+      "sox_market_cap_trn": 15.357,
       "us_market_cap_trn": 76.9929,
-      "share_pct": 20.0311
+      "share_pct": 19.9459
     },
     {
       "date": "2026-08-17",
-      "sox_market_cap_trn": 15.548,
+      "sox_market_cap_trn": 15.4787,
       "us_market_cap_trn": 76.6479,
-      "share_pct": 20.285
+      "share_pct": 20.1946
     },
     {
       "date": "2026-08-18",
-      "sox_market_cap_trn": 14.9424,
+      "sox_market_cap_trn": 14.8791,
       "us_market_cap_trn": 76.0281,
-      "share_pct": 19.6537
+      "share_pct": 19.5705
     },
     {
       "date": "2026-08-19",
-      "sox_market_cap_trn": 14.6652,
+      "sox_market_cap_trn": 14.6058,
       "us_market_cap_trn": 76.2187,
-      "share_pct": 19.241
+      "share_pct": 19.163
     },
     {
       "date": "2026-08-20",
-      "sox_market_cap_trn": 14.7289,
+      "sox_market_cap_trn": 14.669,
       "us_market_cap_trn": 75.5347,
-      "share_pct": 19.4996
+      "share_pct": 19.4202
     },
     {
       "date": "2026-08-21",
-      "sox_market_cap_trn": 14.6833,
+      "sox_market_cap_trn": 14.6245,
       "us_market_cap_trn": 75.8677,
-      "share_pct": 19.3538
+      "share_pct": 19.2763
     },
     {
       "date": "2026-08-24",
-      "sox_market_cap_trn": 14.2778,
+      "sox_market_cap_trn": 14.2207,
       "us_market_cap_trn": 75.633,
-      "share_pct": 18.8777
+      "share_pct": 18.8022
     },
     {
       "date": "2026-08-25",
-      "sox_market_cap_trn": 14.509,
+      "sox_market_cap_trn": 14.4517,
       "us_market_cap_trn": 75.8496,
-      "share_pct": 19.1287
+      "share_pct": 19.0531
     },
     {
       "date": "2026-08-26",
-      "sox_market_cap_trn": 14.4578,
+      "sox_market_cap_trn": 14.401,
       "us_market_cap_trn": 75.8657,
-      "share_pct": 19.0572
+      "share_pct": 18.9822
     },
     {
       "date": "2026-08-27",
-      "sox_market_cap_trn": 15.0561,
+      "sox_market_cap_trn": 14.9979,
       "us_market_cap_trn": 76.347,
-      "share_pct": 19.7207
+      "share_pct": 19.6444
     },
     {
       "date": "2026-08-28",
-      "sox_market_cap_trn": 14.5707,
+      "sox_market_cap_trn": 14.5152,
       "us_market_cap_trn": 76.0923,
-      "share_pct": 19.1488
+      "share_pct": 19.0757
     },
     {
       "date": "2026-08-31",
-      "sox_market_cap_trn": 14.6871,
+      "sox_market_cap_trn": 14.6324,
       "us_market_cap_trn": 75.8496,
-      "share_pct": 19.3635
+      "share_pct": 19.2913
     },
     {
       "date": "2026-09-01",
-      "sox_market_cap_trn": 14.4631,
+      "sox_market_cap_trn": 14.4106,
       "us_market_cap_trn": 75.2519,
-      "share_pct": 19.2196
+      "share_pct": 19.1498
     },
     {
       "date": "2026-09-02",
-      "sox_market_cap_trn": 14.6534,
+      "sox_market_cap_trn": 14.5999,
       "us_market_cap_trn": 75.5949,
-      "share_pct": 19.3841
+      "share_pct": 19.3134
     },
     {
       "date": "2026-09-03",
-      "sox_market_cap_trn": 14.7189,
+      "sox_market_cap_trn": 14.6659,
       "us_market_cap_trn": 76.4072,
-      "share_pct": 19.2638
+      "share_pct": 19.1944
     },
     {
       "date": "2026-09-04",
-      "sox_market_cap_trn": 15.0777,
+      "sox_market_cap_trn": 15.0218,
       "us_market_cap_trn": 76.1665,
-      "share_pct": 19.7957
+      "share_pct": 19.7223
     },
     {
       "date": "2026-09-08",
-      "sox_market_cap_trn": 15.2171,
+      "sox_market_cap_trn": 15.1589,
       "us_market_cap_trn": 75.7393,
-      "share_pct": 20.0915
+      "share_pct": 20.0145
     },
     {
       "date": "2026-09-09",
-      "sox_market_cap_trn": 15.187,
+      "sox_market_cap_trn": 15.1269,
       "us_market_cap_trn": 75.3301,
-      "share_pct": 20.1605
+      "share_pct": 20.0808
     },
     {
       "date": "2026-09-10",
-      "sox_market_cap_trn": 14.8039,
+      "sox_market_cap_trn": 14.746,
       "us_market_cap_trn": 74.8648,
-      "share_pct": 19.7742
+      "share_pct": 19.6968
     },
     {
       "date": "2026-09-11",
-      "sox_market_cap_trn": 14.9379,
+      "sox_market_cap_trn": 14.8785,
       "us_market_cap_trn": 75.4805,
-      "share_pct": 19.7904
+      "share_pct": 19.7117
     },
     {
       "date": "2026-09-14",
-      "sox_market_cap_trn": 14.2521,
+      "sox_market_cap_trn": 14.2005,
       "us_market_cap_trn": 75.1536,
-      "share_pct": 18.9639
+      "share_pct": 18.8953
     },
     {
       "date": "2026-09-15",
-      "sox_market_cap_trn": 14.2719,
+      "sox_market_cap_trn": 14.2197,
       "us_market_cap_trn": 74.7845,
-      "share_pct": 19.084
+      "share_pct": 19.0143
     },
     {
       "date": "2026-09-16",
-      "sox_market_cap_trn": 14.38,
+      "sox_market_cap_trn": 14.3266,
       "us_market_cap_trn": 74.4676,
-      "share_pct": 19.3104
+      "share_pct": 19.2387
     },
     {
       "date": "2026-09-17",
-      "sox_market_cap_trn": 14.8323,
+      "sox_market_cap_trn": 14.777,
       "us_market_cap_trn": 75.286,
-      "share_pct": 19.7013
+      "share_pct": 19.6278
     },
     {
       "date": "2026-09-18",
-      "sox_market_cap_trn": 15.1506,
+      "sox_market_cap_trn": 15.0924,
       "us_market_cap_trn": 75.304,
-      "share_pct": 20.1193
+      "share_pct": 20.042
     },
     {
       "date": "2026-09-21",
-      "sox_market_cap_trn": 15.7089,
+      "sox_market_cap_trn": 15.6491,
       "us_market_cap_trn": 76.4413,
-      "share_pct": 20.5502
+      "share_pct": 20.4721
     },
     {
       "date": "2026-09-22",
-      "sox_market_cap_trn": 15.9492,
+      "sox_market_cap_trn": 15.8867,
       "us_market_cap_trn": 76.4754,
-      "share_pct": 20.8553
+      "share_pct": 20.7737
     },
     {
       "date": "2026-09-23",
-      "sox_market_cap_trn": 15.7301,
+      "sox_market_cap_trn": 15.6691,
       "us_market_cap_trn": 75.8657,
-      "share_pct": 20.7341
+      "share_pct": 20.6538
     },
     {
       "date": "2026-09-24",
-      "sox_market_cap_trn": 15.718,
+      "sox_market_cap_trn": 15.6572,
       "us_market_cap_trn": 75.8356,
-      "share_pct": 20.7264
+      "share_pct": 20.6463
     },
     {
       "date": "2026-09-25",
-      "sox_market_cap_trn": 15.7911,
+      "sox_market_cap_trn": 15.7287,
       "us_market_cap_trn": 76.1745,
-      "share_pct": 20.7301
+      "share_pct": 20.6482
     },
     {
       "date": "2026-09-28",
-      "sox_market_cap_trn": 15.7192,
+      "sox_market_cap_trn": 15.6563,
       "us_market_cap_trn": 75.5765,
-      "share_pct": 20.799
+      "share_pct": 20.7159
     },
     {
       "date": "2026-09-29",
-      "sox_market_cap_trn": 15.8318,
+      "sox_market_cap_trn": 15.7687,
       "us_market_cap_trn": 75.4599,
-      "share_pct": 20.9804
+      "share_pct": 20.8968
     },
     {
       "date": "2026-09-30",
-      "sox_market_cap_trn": 15.8535,
+      "sox_market_cap_trn": 15.7907,
       "us_market_cap_trn": 75.2548,
-      "share_pct": 21.0665
+      "share_pct": 20.9831
     },
     {
       "date": "2026-10-01",
-      "sox_market_cap_trn": 15.9945,
+      "sox_market_cap_trn": 15.9294,
       "us_market_cap_trn": 75.4438,
-      "share_pct": 21.2005
+      "share_pct": 21.1142
     },
     {
       "date": "2026-10-02",
-      "sox_market_cap_trn": 16.3171,
+      "sox_market_cap_trn": 16.2468,
       "us_market_cap_trn": 76.0088,
-      "share_pct": 21.4674
+      "share_pct": 21.3749
     },
     {
       "date": "2026-10-05",
-      "sox_market_cap_trn": 16.4845,
+      "sox_market_cap_trn": 16.415,
       "us_market_cap_trn": 76.5337,
-      "share_pct": 21.5389
+      "share_pct": 21.448
     },
     {
       "date": "2026-10-06",
-      "sox_market_cap_trn": 16.5042,
+      "sox_market_cap_trn": 16.4368,
       "us_market_cap_trn": 76.9238,
-      "share_pct": 21.4553
+      "share_pct": 21.3677
     },
     {
       "date": "2026-10-07",
-      "sox_market_cap_trn": 16.3906,
+      "sox_market_cap_trn": 16.3261,
       "us_market_cap_trn": 76.6202,
-      "share_pct": 21.392
+      "share_pct": 21.3078
     },
     {
       "date": "2026-10-08",
-      "sox_market_cap_trn": 15.8467,
+      "sox_market_cap_trn": 15.7843,
       "us_market_cap_trn": 76.3246,
-      "share_pct": 20.7622
+      "share_pct": 20.6804
     },
     {
       "date": "2026-10-09",
-      "sox_market_cap_trn": 15.7452,
+      "sox_market_cap_trn": 15.6821,
       "us_market_cap_trn": 76.8031,
-      "share_pct": 20.5007
+      "share_pct": 20.4186
     },
     {
       "date": "2026-10-12",
-      "sox_market_cap_trn": 15.4255,
+      "sox_market_cap_trn": 15.3654,
       "us_market_cap_trn": 76.7287,
-      "share_pct": 20.104
+      "share_pct": 20.0256
     },
     {
       "date": "2026-10-13",
-      "sox_market_cap_trn": 15.4381,
+      "sox_market_cap_trn": 15.3785,
       "us_market_cap_trn": 76.6785,
-      "share_pct": 20.1335
+      "share_pct": 20.0559
     },
     {
       "date": "2026-10-14",
-      "sox_market_cap_trn": 14.86,
+      "sox_market_cap_trn": 14.8037,
       "us_market_cap_trn": 75.7856,
-      "share_pct": 19.6079
+      "share_pct": 19.5336
     },
     {
       "date": "2026-10-15",
-      "sox_market_cap_trn": 14.681,
+      "sox_market_cap_trn": 14.6272,
       "us_market_cap_trn": 76.0953,
-      "share_pct": 19.2929
+      "share_pct": 19.2222
     },
     {
       "date": "2026-10-16",
-      "sox_market_cap_trn": 14.2264,
+      "sox_market_cap_trn": 14.1755,
       "us_market_cap_trn": 75.2206,
-      "share_pct": 18.9129
+      "share_pct": 18.8453
     },
     {
       "date": "2026-10-19",
-      "sox_market_cap_trn": 14.4536,
+      "sox_market_cap_trn": 14.401,
       "us_market_cap_trn": 75.5162,
-      "share_pct": 19.1397
+      "share_pct": 19.0701
     },
     {
       "date": "2026-10-20",
-      "sox_market_cap_trn": 14.4195,
+      "sox_market_cap_trn": 14.3668,
       "us_market_cap_trn": 75.8279,
-      "share_pct": 19.0161
+      "share_pct": 18.9465
     },
     {
       "date": "2026-10-21",
-      "sox_market_cap_trn": 14.7139,
+      "sox_market_cap_trn": 14.6598,
       "us_market_cap_trn": 76.2421,
-      "share_pct": 19.2989
+      "share_pct": 19.228
     },
     {
       "date": "2026-10-22",
-      "sox_market_cap_trn": 13.9029,
+      "sox_market_cap_trn": 13.8546,
       "us_market_cap_trn": 75.3875,
-      "share_pct": 18.4419
+      "share_pct": 18.3778
     },
     {
       "date": "2026-10-23",
-      "sox_market_cap_trn": 13.9585,
+      "sox_market_cap_trn": 13.9101,
       "us_market_cap_trn": 75.0074,
-      "share_pct": 18.6095
+      "share_pct": 18.545
     },
     {
       "date": "2026-10-26",
-      "sox_market_cap_trn": 14.3007,
+      "sox_market_cap_trn": 14.2522,
       "us_market_cap_trn": 75.5262,
-      "share_pct": 18.9347
+      "share_pct": 18.8706
     },
     {
       "date": "2026-10-27",
-      "sox_market_cap_trn": 14.6647,
+      "sox_market_cap_trn": 14.614,
       "us_market_cap_trn": 75.9948,
-      "share_pct": 19.297
+      "share_pct": 19.2303
     },
     {
       "date": "2026-10-28",
-      "sox_market_cap_trn": 14.8335,
+      "sox_market_cap_trn": 14.7844,
       "us_market_cap_trn": 76.2461,
-      "share_pct": 19.4548
+      "share_pct": 19.3904
     },
     {
       "date": "2026-10-29",
-      "sox_market_cap_trn": 14.6151,
+      "sox_market_cap_trn": 14.5687,
       "us_market_cap_trn": 76.0591,
-      "share_pct": 19.2154
+      "share_pct": 19.1544
     },
     {
       "date": "2026-10-30",
-      "sox_market_cap_trn": 13.6678,
+      "sox_market_cap_trn": 13.6248,
       "us_market_cap_trn": 74.7179,
-      "share_pct": 18.2926
+      "share_pct": 18.235
     },
     {
       "date": "2026-11-02",
-      "sox_market_cap_trn": 13.2992,
+      "sox_market_cap_trn": 13.2583,
       "us_market_cap_trn": 74.4022,
-      "share_pct": 17.8748
+      "share_pct": 17.8198
     },
     {
       "date": "2026-11-03",
-      "sox_market_cap_trn": 13.6073,
+      "sox_market_cap_trn": 13.5651,
       "us_market_cap_trn": 74.6455,
-      "share_pct": 18.2292
+      "share_pct": 18.1727
     },
     {
       "date": "2026-11-04",
-      "sox_market_cap_trn": 13.2096,
+      "sox_market_cap_trn": 13.1702,
       "us_market_cap_trn": 75.7937,
-      "share_pct": 17.4283
+      "share_pct": 17.3764
     },
     {
       "date": "2026-11-05",
-      "sox_market_cap_trn": 11.7149,
+      "sox_market_cap_trn": 11.6816,
       "us_market_cap_trn": 72.4959,
-      "share_pct": 16.1594
+      "share_pct": 16.1134
     },
     {
       "date": "2026-11-06",
-      "sox_market_cap_trn": 12.2015,
+      "sox_market_cap_trn": 12.1673,
       "us_market_cap_trn": 72.7794,
-      "share_pct": 16.765
+      "share_pct": 16.7181
     },
     {
       "date": "2026-11-09",
-      "sox_market_cap_trn": 12.5745,
+      "sox_market_cap_trn": 12.536,
       "us_market_cap_trn": 74.5831,
-      "share_pct": 16.8598
+      "share_pct": 16.8081
     },
     {
       "date": "2026-11-10",
-      "sox_market_cap_trn": 12.4348,
+      "sox_market_cap_trn": 12.3964,
       "us_market_cap_trn": 74.3117,
-      "share_pct": 16.7333
+      "share_pct": 16.6816
     },
     {
       "date": "2026-11-11",
-      "sox_market_cap_trn": 13.0266,
+      "sox_market_cap_trn": 12.985,
       "us_market_cap_trn": 75.2568,
-      "share_pct": 17.3096
+      "share_pct": 17.2542
     },
     {
       "date": "2026-11-12",
-      "sox_market_cap_trn": 12.8868,
+      "sox_market_cap_trn": 12.8455,
       "us_market_cap_trn": 74.929,
-      "share_pct": 17.1987
+      "share_pct": 17.1435
     },
     {
       "date": "2026-11-13",
-      "sox_market_cap_trn": 12.4967,
+      "sox_market_cap_trn": 12.4576,
       "us_market_cap_trn": 74.6254,
-      "share_pct": 16.7459
+      "share_pct": 16.6935
     },
     {
       "date": "2026-11-16",
-      "sox_market_cap_trn": 11.8499,
+      "sox_market_cap_trn": 11.8136,
       "us_market_cap_trn": 73.256,
-      "share_pct": 16.1761
+      "share_pct": 16.1264
     },
     {
       "date": "2026-11-17",
-      "sox_market_cap_trn": 11.7987,
+      "sox_market_cap_trn": 11.762,
       "us_market_cap_trn": 72.4295,
-      "share_pct": 16.29
+      "share_pct": 16.2393
     },
     {
       "date": "2026-11-18",
-      "sox_market_cap_trn": 11.7936,
+      "sox_market_cap_trn": 11.7567,
       "us_market_cap_trn": 72.2867,
-      "share_pct": 16.315
+      "share_pct": 16.264
     },
     {
       "date": "2026-11-19",
-      "sox_market_cap_trn": 11.44,
+      "sox_market_cap_trn": 11.4044,
       "us_market_cap_trn": 70.865,
-      "share_pct": 16.1434
+      "share_pct": 16.0931
     },
     {
       "date": "2026-11-20",
-      "sox_market_cap_trn": 10.0966,
+      "sox_market_cap_trn": 10.0645,
       "us_market_cap_trn": 68.3736,
-      "share_pct": 14.7668
+      "share_pct": 14.7198
     },
     {
       "date": "2026-11-23",
-      "sox_market_cap_trn": 11.8348,
+      "sox_market_cap_trn": 11.7982,
       "us_market_cap_trn": 71.4402,
-      "share_pct": 16.5661
+      "share_pct": 16.5148
     },
     {
       "date": "2026-11-24",
-      "sox_market_cap_trn": 11.0903,
+      "sox_market_cap_trn": 11.0568,
       "us_market_cap_trn": 71.1526,
-      "share_pct": 15.5866
+      "share_pct": 15.5396
     },
     {
       "date": "2026-11-25",
-      "sox_market_cap_trn": 10.8519,
+      "sox_market_cap_trn": 10.8186,
       "us_market_cap_trn": 71.0239,
-      "share_pct": 15.2792
+      "share_pct": 15.2323
     },
     {
       "date": "2026-11-27",
-      "sox_market_cap_trn": 11.1988,
+      "sox_market_cap_trn": 11.1639,
       "us_market_cap_trn": 72.2706,
-      "share_pct": 15.4957
+      "share_pct": 15.4473
     },
     {
       "date": "2026-11-30",
-      "sox_market_cap_trn": 11.4668,
+      "sox_market_cap_trn": 11.4297,
       "us_market_cap_trn": 72.6085,
-      "share_pct": 15.7926
+      "share_pct": 15.7415
     },
     {
       "date": "2026-12-01",
-      "sox_market_cap_trn": 11.9357,
+      "sox_market_cap_trn": 11.8967,
       "us_market_cap_trn": 73.2801,
-      "share_pct": 16.2878
+      "share_pct": 16.2346
     },
     {
       "date": "2026-12-02",
-      "sox_market_cap_trn": 11.6612,
+      "sox_market_cap_trn": 11.6234,
       "us_market_cap_trn": 73.2982,
-      "share_pct": 15.9092
+      "share_pct": 15.8577
     },
     {
       "date": "2026-12-03",
-      "sox_market_cap_trn": 11.9111,
+      "sox_market_cap_trn": 11.8712,
       "us_market_cap_trn": 73.3706,
-      "share_pct": 16.2342
+      "share_pct": 16.1798
     },
     {
       "date": "2026-12-04",
-      "sox_market_cap_trn": 11.1293,
+      "sox_market_cap_trn": 11.0924,
       "us_market_cap_trn": 72.3712,
-      "share_pct": 15.3781
+      "share_pct": 15.3271
     },
     {
       "date": "2026-12-07",
-      "sox_market_cap_trn": 10.6394,
+      "sox_market_cap_trn": 10.6047,
       "us_market_cap_trn": 71.6071,
-      "share_pct": 14.8581
+      "share_pct": 14.8095
     },
     {
       "date": "2026-12-08",
-      "sox_market_cap_trn": 10.5689,
+      "sox_market_cap_trn": 10.5342,
       "us_market_cap_trn": 71.9409,
-      "share_pct": 14.6912
+      "share_pct": 14.6429
     },
     {
       "date": "2026-12-09",
-      "sox_market_cap_trn": 10.8603,
+      "sox_market_cap_trn": 10.8245,
       "us_market_cap_trn": 71.9831,
-      "share_pct": 15.0873
+      "share_pct": 15.0375
     },
     {
       "date": "2026-12-10",
-      "sox_market_cap_trn": 10.3823,
+      "sox_market_cap_trn": 10.3491,
       "us_market_cap_trn": 69.8757,
-      "share_pct": 14.8582
+      "share_pct": 14.8108
     },
     {
       "date": "2026-12-11",
-      "sox_market_cap_trn": 10.7696,
+      "sox_market_cap_trn": 10.7342,
       "us_market_cap_trn": 70.0547,
-      "share_pct": 15.3731
+      "share_pct": 15.3226
     },
     {
       "date": "2026-12-14",
-      "sox_market_cap_trn": 10.4781,
+      "sox_market_cap_trn": 10.4436,
       "us_market_cap_trn": 69.2845,
-      "share_pct": 15.1233
+      "share_pct": 15.0735
     },
     {
       "date": "2026-12-15",
-      "sox_market_cap_trn": 10.3517,
+      "sox_market_cap_trn": 10.3175,
       "us_market_cap_trn": 68.4218,
-      "share_pct": 15.1293
+      "share_pct": 15.0793
     },
     {
       "date": "2026-12-16",
-      "sox_market_cap_trn": 10.8724,
+      "sox_market_cap_trn": 10.8351,
       "us_market_cap_trn": 69.1377,
-      "share_pct": 15.7257
+      "share_pct": 15.6718
     },
     {
       "date": "2026-12-17",
-      "sox_market_cap_trn": 11.8514,
+      "sox_market_cap_trn": 11.8113,
       "us_market_cap_trn": 71.3275,
-      "share_pct": 16.6154
+      "share_pct": 16.5593
     },
     {
       "date": "2026-12-18",
-      "sox_market_cap_trn": 11.9119,
+      "sox_market_cap_trn": 11.8734,
       "us_market_cap_trn": 72.3511,
-      "share_pct": 16.4641
+      "share_pct": 16.4108
     },
     {
       "date": "2026-12-21",
-      "sox_market_cap_trn": 11.9172,
+      "sox_market_cap_trn": 11.8789,
       "us_market_cap_trn": 72.7754,
-      "share_pct": 16.3753
+      "share_pct": 16.3226
     },
     {
       "date": "2026-12-22",
-      "sox_market_cap_trn": 11.4347,
+      "sox_market_cap_trn": 11.3996,
       "us_market_cap_trn": 72.4415,
-      "share_pct": 15.7847
+      "share_pct": 15.7362
     },
     {
       "date": "2026-12-23",
-      "sox_market_cap_trn": 11.6935,
+      "sox_market_cap_trn": 11.658,
       "us_market_cap_trn": 73.0426,
-      "share_pct": 16.0091
+      "share_pct": 15.9605
     },
     {
       "date": "2026-12-24",
-      "sox_market_cap_trn": 11.6455,
+      "sox_market_cap_trn": 11.611,
       "us_market_cap_trn": 73.5691,
-      "share_pct": 15.8294
+      "share_pct": 15.7824
+    },
+    {
+      "date": "2026-12-28",
+      "sox_market_cap_trn": 11.6828,
+      "us_market_cap_trn": 73.4219,
+      "share_pct": 15.9119
     }
   ]
 }
