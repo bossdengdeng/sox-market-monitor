@@ -36,7 +36,7 @@
     "ENTG",
     "AMKR"
   ],
-  "updated_at": "2027-01-01T03:01:13.351435+00:00",
+  "updated_at": "2027-01-02T02:49:23.296110+00:00",
   "rows": [
     {
       "date": "2026-01-02",
@@ -90,7 +90,7 @@
       "date": "2026-01-14",
       "sox_market_cap_trn": 10.9103,
       "us_market_cap_trn": 67.9888,
-      "share_pct": 16.0472
+      "share_pct": 16.0473
     },
     {
       "date": "2026-01-15",
@@ -167,7 +167,7 @@
     {
       "date": "2026-02-03",
       "sox_market_cap_trn": 11.0283,
-      "us_market_cap_trn": 67.7596,
+      "us_market_cap_trn": 67.7595,
       "share_pct": 16.2757
     },
     {
@@ -245,7 +245,7 @@
     {
       "date": "2026-02-23",
       "sox_market_cap_trn": 11.5849,
-      "us_market_cap_trn": 67.0837,
+      "us_market_cap_trn": 67.0836,
       "share_pct": 17.2693
     },
     {
@@ -263,7 +263,7 @@
     {
       "date": "2026-02-26",
       "sox_market_cap_trn": 11.4332,
-      "us_market_cap_trn": 67.8872,
+      "us_market_cap_trn": 67.8871,
       "share_pct": 16.8414
     },
     {
@@ -413,7 +413,7 @@
     {
       "date": "2026-04-02",
       "sox_market_cap_trn": 10.887,
-      "us_market_cap_trn": 64.7537,
+      "us_market_cap_trn": 64.7538,
       "share_pct": 16.813
     },
     {
@@ -551,7 +551,7 @@
     {
       "date": "2026-05-06",
       "sox_market_cap_trn": 14.4047,
-      "us_market_cap_trn": 72.3739,
+      "us_market_cap_trn": 72.374,
       "share_pct": 19.9031
     },
     {
